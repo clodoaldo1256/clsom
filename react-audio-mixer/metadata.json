@@ -1,0 +1,5 @@
+
+{
+  "name": "React Audio Mixer",
+  "description": "A fully functional and visually identical replica of a Taramps T 0202 audio mixer, created with React and Tailwind CSS. This web application allows users to upload and play music, controlling the volume with an interactive fader and adjusting EQ settings with detailed, LED-lit rotary knobs, just like the real hardware."
+}
